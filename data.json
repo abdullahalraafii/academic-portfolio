@@ -1483,14 +1483,6 @@
    "caption": "Nutritional assessment and diuretic activity of hydroethanolic extract and solvent fractions."
   },
   {
-   "id": 9,
-   "album": "Lab & Research",
-   "title": "PRMT5 Inhibitor Discovery",
-   "category": "Dry Lab Research",
-   "imgUrl": "https://github.com/user-attachments/assets/dc0adcfa-5dc1-43de-8bea-3ce29125dc51",
-   "caption": "Machine learning, pan-cancer analysis, and in silico approaches for cancer treatment."
-  },
-  {
    "id": 1794984285503,
    "album": "Conferences",
    "title": "Cancer",
@@ -1499,12 +1491,20 @@
    "caption": ""
   },
   {
+   "id": 9,
+   "album": "Lab & Research",
+   "title": "PRMT5 Inhibitor Discovery",
+   "category": "Dry Lab Research",
+   "imgUrl": "https://github.com/user-attachments/assets/dc0adcfa-5dc1-43de-8bea-3ce29125dc51",
+   "caption": "Machine learning, pan-cancer analysis, and in silico approaches for cancer treatment."
+  },
+  {
    "id": 1795097225122,
    "album": "Lab & Research",
-   "title": "Fungal subculture",
-   "category": "Fungal project",
+   "title": "WhatsApp Image 2026 11 19 at 8.07.48 PM",
+   "category": "",
    "imgUrl": "images/95fb4ed831487.jpg",
-   "caption": "Performing fungal subculture procedures under aseptic conditions in a biosafety cabinet."
+   "caption": ""
   }
  ],
  "galleryAlbums": [
